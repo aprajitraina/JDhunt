@@ -1,0 +1,6 @@
+@JDhunt.Api_HostAddress = http://localhost:5166
+
+GET {{JDhunt.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,24 @@
+# Build artifacts
+bin/
+obj/
+*.user
+*.db
+*.db-shm
+*.db-wal
+
+# IDE
+.vs/
+.idea/
+*.swp
+
+# Environment
+.env
+appsettings.*.local.json
+
+# Node
+node_modules/
+dist/
+
+# OS
+Thumbs.db
+.DS_Store
